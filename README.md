@@ -37,7 +37,7 @@
 
 ## Step 1 — Install Ubuntu Server
 
-**What:** Install Ubuntu Server 26.04 LTS in VirtualBox without a GUI (headless).
+**What:** Install Ubuntu Server 24.04 LTS in VirtualBox without a GUI (headless).
 
 **Settings during installation:**
 
